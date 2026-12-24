@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Palette: outline #0b1230 | navy #1a2750 | navy-light #26386b | rim #3a5aa8 | belly #f2f8ff | cyan #22c3ff | cyan-dark #0b8fc4 | pink #ff7a9c -->
+  <g transform="translate(-28 0)">
+
+    <!-- ground shadow (stacked ellipses = soft edge) -->
+    <ellipse cx="258" cy="474" rx="150" ry="19" fill="#0b1230" opacity=".10"/>
+    <ellipse cx="258" cy="474" rx="128" ry="15" fill="#0b1230" opacity=".14"/>
+    <ellipse cx="258" cy="474" rx="102" ry="11" fill="#0b1230" opacity=".20"/>
+
+    <!-- tail: S-curve with outline -->
+    <path d="M330 404 C412 414 446 366 422 316 C408 286 428 262 458 268" fill="none" stroke="#0b1230" stroke-width="28" stroke-linecap="round"/>
+    <path d="M330 404 C412 414 446 366 422 316 C408 286 428 262 458 268" fill="none" stroke="#1a2750" stroke-width="20" stroke-linecap="round"/>
+    <path d="M422 300 C416 284 436 264 458 268" fill="none" stroke="#22c3ff" stroke-width="20" stroke-linecap="round"/>
+
+    <!-- body -->
+    <path d="M190 206 Q150 250 150 330 Q152 410 190 436 Q222 448 256 448 Q294 448 326 436 Q364 410 364 330 Q364 250 322 206 Z"
+          fill="#1a2750" stroke="#0b1230" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- chin shadow on chest -->
+    <ellipse cx="256" cy="226" rx="82" ry="20" fill="#0b1230" opacity=".5"/>
+
+    <!-- belly -->
+    <path d="M256 252 Q330 264 340 332 Q344 410 256 430 Q168 410 172 332 Q182 264 256 252 Z" fill="#f2f8ff"/>
+    <path d="M256 252 Q330 264 340 332 Q343 360 336 380 Q300 392 256 394 Q214 392 176 380 Q169 360 172 332 Q182 264 256 252 Z" fill="none"/>
+
+    <!-- badge -->
+    <circle cx="256" cy="344" r="31" fill="#22c3ff" stroke="#0b8fc4" stroke-width="3"/>
+    <text x="256" y="359" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="42" fill="#ffffff">4</text>
+
+    <!-- left arm (hanging): shadow on body, limb, rim highlight, paw -->
+    <path d="M192 232 Q160 244 154 298 Q150 332 160 350 Q172 360 184 348 Q192 312 210 268 Z" fill="#0b1230" opacity=".35" transform="translate(7 5)"/>
+    <path d="M186 224 Q154 236 148 292 Q144 326 154 344 Q166 354 178 342 Q186 306 204 262 Z" fill="#26386b" stroke="#0b1230" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M178 232 Q156 248 152 292 Q149 322 156 338" fill="none" stroke="#3a5aa8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M200 266 Q192 300 184 338" fill="none" stroke="#14204a" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+    <ellipse cx="164" cy="346" rx="16" ry="14" fill="#f2f8ff" stroke="#0b1230" stroke-width="3"/>
+    <path d="M158 350 L158 357 M165 351 L165 359 M172 350 L172 357" stroke="#9db8d8" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- right arm (raised, waving) -->
+    <path d="M330 232 Q376 224 410 244 Q424 254 416 268 Q404 278 392 270 Q368 256 330 266 Z" fill="#0b1230" opacity=".35" transform="translate(5 6)"/>
+    <path d="M324 220 Q372 212 406 232 Q420 242 412 256 Q400 266 388 258 Q364 244 324 256 Z" fill="#26386b" stroke="#0b1230" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M330 222 Q372 218 402 236" fill="none" stroke="#3a5aa8" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="406" cy="246" rx="16" ry="15" fill="#f2f8ff" stroke="#0b1230" stroke-width="3"/>
+    <path d="M410 238 L417 240 M411 246 L419 248 M409 254 L416 258" stroke="#9db8d8" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- feet: paws with toes -->
+    <g transform="rotate(-5 212 448)">
+      <path d="M166 452 Q166 428 194 426 L232 426 Q260 428 260 452 Q260 470 238 470 L186 470 Q166 470 166 452 Z" fill="#22c3ff" stroke="#0b1230" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M192 452 L192 468 M213 450 L213 468 M234 452 L234 468" stroke="#0b8fc4" stroke-width="3" stroke-linecap="round"/>
+      <path d="M180 436 Q196 430 214 431" fill="none" stroke="#8fe6ff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(5 302 448)">
+      <path d="M254 452 Q254 428 282 426 L320 426 Q348 428 348 452 Q348 470 326 470 L274 470 Q254 470 254 452 Z" fill="#22c3ff" stroke="#0b1230" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M280 452 L280 468 M301 450 L301 468 M322 452 L322 468" stroke="#0b8fc4" stroke-width="3" stroke-linecap="round"/>
+      <path d="M268 436 Q284 430 302 431" fill="none" stroke="#8fe6ff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- head (tilted) -->
+    <g transform="rotate(-7 256 210)">
+      <path d="M184 122 L176 34 Q176 26 184 30 L236 64 Q256 58 276 64 L328 30 Q336 26 336 34 L328 122 Q352 136 350 164 Q346 192 322 206 Q290 218 256 218 Q222 218 190 206 Q166 192 162 164 Q160 136 184 122 Z"
+            fill="#1a2750" stroke="#0b1230" stroke-width="4" stroke-linejoin="round"/>
+      <!-- inner ears -->
+      <path d="M186 102 L180 54 L222 78 Z" fill="#22c3ff"/>
+      <path d="M326 102 L332 54 L290 78 Z" fill="#22c3ff"/>
+      <path d="M190 98 L186 66 L212 80 Z" fill="#8fe6ff" opacity=".6"/>
+      <path d="M322 98 L326 66 L300 80 Z" fill="#8fe6ff" opacity=".6"/>
+      <!-- forehead stripes -->
+      <g stroke="#2c4580" stroke-width="7" stroke-linecap="round">
+        <path d="M256 80 L256 104"/>
+        <path d="M236 84 L240 102"/>
+        <path d="M276 84 L272 102"/>
+      </g>
+      <!-- rim light on cheek -->
+      <path d="M170 150 Q166 176 190 200" fill="none" stroke="#3a5aa8" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+      <!-- muzzle -->
+      <ellipse cx="256" cy="168" rx="44" ry="28" fill="#f2f8ff"/>
+      <!-- eyes -->
+      <circle cx="220" cy="130" r="25" fill="#ffffff"/>
+      <circle cx="292" cy="130" r="25" fill="#ffffff"/>
+      <circle cx="225" cy="133" r="16" fill="#22c3ff"/>
+      <circle cx="287" cy="133" r="16" fill="#22c3ff"/>
+      <circle cx="226" cy="134" r="8" fill="#0b1020"/>
+      <circle cx="286" cy="134" r="8" fill="#0b1020"/>
+      <circle cx="230" cy="127" r="4" fill="#ffffff"/>
+      <circle cx="290" cy="127" r="4" fill="#ffffff"/>
+      <!-- nose + mouth -->
+      <path d="M247 154 Q256 149 265 154 Q261 165 256 167 Q251 165 247 154 Z" fill="#ff7a9c"/>
+      <path d="M256 167 L256 175 M256 175 Q248 185 238 179 M256 175 Q264 185 274 179" fill="none" stroke="#1a2750" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- whiskers -->
+      <g stroke="#22c3ff" stroke-width="4" stroke-linecap="round">
+        <path d="M212 168 L150 158"/>
+        <path d="M212 180 L152 190"/>
+        <path d="M300 168 L362 158"/>
+        <path d="M300 180 L360 190"/>
+      </g>
+    </g>
+  </g>
+</svg>
